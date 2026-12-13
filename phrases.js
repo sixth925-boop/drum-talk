@@ -40,7 +40,7 @@ window.PHRASES=[
     "id": "v12-0-5",
     "cat": "警告・緊急",
     "text": "超怪しい！超怪しい！",
-    "speech": "超怪しい！超怪しい！",
+    "speech": "超あやしい！超あやしい！",
     "tone": "warn",
     "legacyId": "p6-0"
   },
